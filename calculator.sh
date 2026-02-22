@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "Enter the first number:"
+echo "Enter the first number:" # Enter the first value
 read value1
 
 echo "Enter the operator:"
